@@ -1,0 +1,6 @@
+FLASK_APP=cosessions.py
+
+FLASK_DEBUG=1
+
+# SECRET_KEY=
+# DATABASE_URL=
