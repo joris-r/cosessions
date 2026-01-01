@@ -1,5 +1,27 @@
 
 
+## Deuxième essai
+
+~~~
+uv init
+uv add litestar --extra standard
+~~~
+
+https://docs.litestar.dev/2/#minimal-example
+
+uv run litestar run --reload
+
+
+http://localhost:8000
+http://localhost:8000/schema (for ReDoc),
+http://localhost:8000/schema/swagger (for Swagger UI),
+http://localhost:8000/schema/elements (for Stoplight Elements)
+http://localhost:8000/schema/rapidoc (for RapiDoc)
+
+
+https://docs.litestar.dev/2/usage/templating.html
+
+
 
 ## Premier essai avec Flask
 
