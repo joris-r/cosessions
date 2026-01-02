@@ -1,28 +1,5 @@
 
 
-## Deuxième essai
-
-~~~
-uv init
-uv add litestar --extra standard
-~~~
-
-https://docs.litestar.dev/2/#minimal-example
-
-uv run litestar run --reload
-
-
-http://localhost:8000
-http://localhost:8000/schema (for ReDoc),
-http://localhost:8000/schema/swagger (for Swagger UI),
-http://localhost:8000/schema/elements (for Stoplight Elements)
-http://localhost:8000/schema/rapidoc (for RapiDoc)
-
-
-https://docs.litestar.dev/2/usage/templating.html
-
-
-
 ## Premier essai avec Flask
 
 Notes
@@ -108,3 +85,34 @@ class Register(db.Model):
     status_id: so.Mapped[int] = so.mapped_column(sa.ForeignKey(Status.id))
     times
 ~~~
+
+
+## Deuxième essai
+
+~~~
+uv init
+uv add litestar --extra standard
+~~~
+
+https://docs.litestar.dev/2/#minimal-example
+
+uv run litestar run --reload --debug
+
+
+http://localhost:8000
+http://localhost:8000/schema (for ReDoc),
+http://localhost:8000/schema/swagger (for Swagger UI),
+http://localhost:8000/schema/elements (for Stoplight Elements)
+http://localhost:8000/schema/rapidoc (for RapiDoc)
+
+
+https://docs.litestar.dev/2/usage/templating.html
+
+# Ajout de template de base
+
+https://pypi.org/project/Jinja2/
+https://github.com/pallets/jinja
+https://jinja.palletsprojects.com/en/stable/
+
+
+==> Prochaine étape : ajouter les styles CSS

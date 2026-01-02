@@ -1,0 +1,21 @@
+{% extends "html.html" %}
+
+{% block body %}
+<body class="l_center l_box l_flow">
+
+  <header class="l_box">
+    Entête
+    <hr>
+  </header>
+
+  <article class="l_flow">
+    {% block content %}Hello World{% endblock %}
+  </article>
+
+  <footer class="l_flow">
+    <hr>
+    <p>Pied de page</p>
+  </footer>
+
+</body>
+{% endblock %}
